@@ -1,5 +1,5 @@
 # Client Tutorials
-## Create a Plugin:
+## Create a Plugin
 1. Reference the PluginApi
 2. Create a class implementing IPlugin
 3. Add your code
