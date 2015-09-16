@@ -1,5 +1,6 @@
 # Lifecycle
 All plugins get a call to PreStart, then all to OnStart and so on...
+
 1. PreStart()
 2. OnStart()
 3. PostStart()
