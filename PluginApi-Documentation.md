@@ -12,7 +12,7 @@ All plugins get a call to PreStart, then all to OnStart and so on...
 
 # PluginApi
 Using the PluginApi.PluginApi to communicate with the client a version check is needed to beware compatibility. we won't guarantee backwards compatibility!
-Use PluginApi.PluginApiVersion == "*current pluginapi version*" before making a call to PluginApi, PluginApi.Console_WriteLine(msg) will be most likely backwards compatible.
+Use PluginApi.PluginApiVersion == --current pluginapi version-- before making a call to PluginApi, PluginApi.Console_WriteLine(msg) will be most likely backwards compatible.
 
 # Events
 PluginApi also supports events.
