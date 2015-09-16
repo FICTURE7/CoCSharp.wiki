@@ -1,0 +1,7 @@
+### Client Tutorials
+## Create a Plugin:
+1. Reference the PluginApi
+2. Create a class implementing IPlugin
+3. Add your code
+## Install a Plugin
+Simply put the plugin without CoCSharp.PluginApi.dll in the plugins folder of the client
