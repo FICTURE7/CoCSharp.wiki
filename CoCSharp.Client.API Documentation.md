@@ -2,11 +2,13 @@
 We are trying to make the plugin API intuitive and easy to use. Help to improve it by giving feedbacks,
 it can't really do much at the moment. :]
 
-The base class is the [Plugin](https://github.com/FICTURE7/CoCSharp/wiki/CoCSharp.Client.API-Documentation#plugin) class.
+The base class is the [`Plugin`](#plugin) class. It is the class that contains
+all the properties and methods to write plugins.
 
-## Plugin
+## Plugin Class
 ### Description
-The base class that every plugin should inherit from.
+Base class that every plugin should inherit from. It is an abstract class.<br>
+Source: [CoCSharp.Client.API.Plugin](https://github.com/FICTURE7/CoCSharp/blob/plugin-api/CoCSharp.Client.API/Plugin.cs)
 
 ### Properties
 | Name        | Type       | Description                         |
@@ -19,11 +21,40 @@ The base class that every plugin should inherit from.
 ### Methods
 | Modifier | Name      | Description                         |
 |:---------|:----------|:------------------------------------|
-| abstract | OnUpdate  | Called every 100ms.                 |
-| abstract | OnEnable  | Called when the plugin is enabled.  |
-| abstract | OnDisable | Called when the plugin is disabled. |
-| abstract | OnLoad    | Called when the plugin is loaded.   |
-| abstract | OnUnload  | Called when the plugin is unloaded. |
+| virtual  | OnUpdate  | Called every 100ms.                 |
+| virtual  | OnEnable  | Called when the plugin is enabled.  |
+| virtual  | OnDisable | Called when the plugin is disabled. |
+| virtual  | OnLoad    | Called when the plugin is loaded.   |
+| virtual  | OnUnload  | Called when the plugin is unloaded. |
 
 ### Note
 A `PluginException` will be raised if you access the `Client` property beofore `OnLoad` method was called.
+
+## ICoCClient Interface
+### Description
+Provides methods to control shizz.<br>
+Source: [CoCSharp.Client.API.ICoCClient](https://github.com/FICTURE7/CoCSharp/blob/plugin-api/CoCSharp.Client.API/ICoCClient.cs)
+
+### Properties
+| Name           | Type                | Description                                                                    |
+|:---------------|:--------------------|:-------------------------------------------------------------------------------|
+| Connection     | Socket              | Gets or sets the Socket which is associated with this ICoCClient.              |
+| Home           | Village             | Gets or sets the Village which is associated with this ICoCClient.             |
+| Avatar         | Avatar              | Gets or sets the Avatar which is associated with this ICoCClient.              |
+| Fingerprint    | Fingerprint         | Gets or sets the Fingerprint which is associated with this ICoCClient.         |
+| PacketLogger   | PacketLogger        | Gets or sets the PacketLogger which is associated with this ICoCClient.        |
+| NetworkManager | NetworkManagerAsync | Gets or sets the NetworkManagerAsync which is associated with this ICoCClient. |
+
+### Methods
+| Modifier | Name            | Description                                     |
+|:---------|:----------------|:------------------------------------------------|
+| None     | SendChatMessage | Sends the specified message to the global chat. |
+
+### Events
+| Name        | Description                                       |
+|:------------|:--------------------------------------------------|
+| ChatMessage | The event raised when a chat message is received. |
+| Login       | The event raised when logged in successfully.     |
+
+### Note
+[`Client`](#plugin) property in [`Plugin`](#plugin) class will be set after [`OnLoad`](#plugin) method was called.
