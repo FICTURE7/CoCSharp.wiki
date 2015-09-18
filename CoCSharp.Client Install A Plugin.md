@@ -1,2 +1,3 @@
-# Install
-Just place the .dll plugin in the `plugins` folder. Yep thats it.
+# Install a Plugin
+When you run `CoCSharp.Client` for the first time a folder called `plugins` should be created, then 
+just place the `.dll` file in the `plugins` folder. Yep thats it.

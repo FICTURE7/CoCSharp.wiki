@@ -26,4 +26,4 @@ The base class that every plugin should inherit from.
 | abstract | OnUnload  | Called when the plugin is unloaded. |
 
 ### Note
-A PluginException will be raised if you access the "Client" property beofore "OnLoad" was called.
+A `PluginException` will be raised if you access the `Client` property beofore `OnLoad` method was called.

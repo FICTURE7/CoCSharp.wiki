@@ -1,1 +1,1 @@
-Welcome to the CoCSharp wiki!
+Welcome to the CoCSharp wiki! =]
