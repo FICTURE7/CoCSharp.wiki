@@ -32,7 +32,7 @@ A `PluginException` will be raised if you access the `Client` property beofore `
 
 ## ICoCClient Interface
 ### Description
-Provides methods to control shizz.<br>
+Provides methods to for plugins to use.<br>
 Source: [CoCSharp.Client.API.ICoCClient](https://github.com/FICTURE7/CoCSharp/blob/plugin-api/CoCSharp.Client.API/ICoCClient.cs)
 
 ### Properties
