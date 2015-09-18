@@ -12,7 +12,7 @@ Now add `CoCSharp` and `CoCSharp.Client.API` as a reference to the project.
 Once you're done with that you need to create a class and call it what ever you like but it would be better if named it
 to the name of the plugin, like `PrintPlayerInfoPlugin`.
 
-Then make sure that the class inherits from the `Plugin` class. See [CoCSharp.Client.API Documentation](/CoCSharp.Client.API-Documentation.md).
+Then make sure that the class inherits from the `Plugin` class. See [CoCSharp.Client.API Documentation](/FICTURE7/CoCSharp/wiki/CoCSharp.Client.API-Documentation).
  
 Like this
 
