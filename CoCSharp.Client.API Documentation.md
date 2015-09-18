@@ -2,7 +2,7 @@
 We are trying to make the plugin API intuitive and easy to use. Help to improve it by giving feedbacks,
 it can't really do much at the moment. :]
 
-The base class is the [`Plugin`](#plugin) class. It is the class that contains
+The base class is the [`Plugin`](#plugin-class) class. It is the class that contains
 all the properties and methods to write plugins.
 
 ## Plugin Class
@@ -57,4 +57,4 @@ Source: [CoCSharp.Client.API.ICoCClient](https://github.com/FICTURE7/CoCSharp/bl
 | Login       | The event raised when logged in successfully.     |
 
 ### Note
-[`Client`](#plugin) property in [`Plugin`](#plugin) class will be set after [`OnLoad`](#plugin) method was called.
+[`Client`](#properties) property in [`Plugin`](#plugin-class) class will be set after [`OnLoad`](#methods) method was called.
