@@ -18,12 +18,12 @@ Like this
 
 ![Inherit from Plugin](images/inherit-from-plugin.png "Inherit from Plugin")
 
-Then you type de codez and can something like this.
+Then you type de codez and can do something like this.
 
 ![Type de Codez](images/type-de-codez.png "Type de Codez")
 
 To run your plugin just copy the compiled plugin into the `plugins` folder.
 
 ###Tip
-You can use a post build event that copies the compiled plugin into the `plugins` folder part.
+You can use a post build event command that copies the compiled plugin into the `plugins` folder part.
 
