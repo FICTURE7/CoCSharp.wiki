@@ -24,6 +24,6 @@ Then you type de codez and can do something like this.
 
 To run your plugin just copy the compiled plugin into the `plugins` folder.
 
-###Tip
+### Tip
 You can use a post build event command that copies the compiled plugin into the `plugins` folder part.
 

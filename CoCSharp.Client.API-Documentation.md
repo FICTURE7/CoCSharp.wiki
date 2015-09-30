@@ -8,7 +8,7 @@ all the properties and methods to write plugins.
 ## Plugin Class
 ### Description
 Base class that every plugin should inherit from. It is an abstract class.<br>
-Source: [CoCSharp.Client.API.Plugin](https://github.com/FICTURE7/CoCSharp/blob/plugin-api/CoCSharp.Client.API/Plugin.cs)
+Source: [CoCSharp.Client.API.Plugin](https://github.com/FICTURE7/CoCSharp/blob/master/CoCSharp.Client.API/Plugin.cs)
 
 ### Properties
 | Name        | Type                                | Description                         |
@@ -33,7 +33,7 @@ A `PluginException` will be raised if you access the `Client` property beofore `
 ## ICoCClient Interface
 ### Description
 Provides methods to for plugins to use.<br>
-Source: [CoCSharp.Client.API.ICoCClient](https://github.com/FICTURE7/CoCSharp/blob/plugin-api/CoCSharp.Client.API/ICoCClient.cs)
+Source: [CoCSharp.Client.API.ICoCClient](https://github.com/FICTURE7/CoCSharp/blob/master/CoCSharp.Client.API/ICoCClient.cs)
 
 ### Properties
 | Name           | Type                | Description                                                            |
