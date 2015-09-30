@@ -47,7 +47,7 @@ Source: [CoCSharp.Client.API.ICoCClient](https://github.com/FICTURE7/CoCSharp/bl
 | Name                  | Description                                                           |
 |:----------------------|:----------------------------------------------------------------------|
 | SendChatMessage       | Sends the specified message to the global chat.                       |
-| QueuePacket           | Sends the specified packet to the server.                             |
+| SendPacket            | Sends the specified packet to the server.                             |
 | RegisterPacketHandler | Registers the specified PacketHandler with the specified packet type. |
 
 ### Events
