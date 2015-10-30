@@ -1,5 +1,4 @@
-### If you want to use the CoCSharp.Client with you own CoC account, please follow these introductions:
-
+# Login with your account
 **Requirements:**
 
 * **rooted Bluestacks with the app "Hosts Editor" installed**
