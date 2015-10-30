@@ -1,4 +1,4 @@
-### If you want to use the CoCSharp.Client with you own CoC account, please follow these introduction:
+### If you want to use the CoCSharp.Client with you own CoC account, please follow these introductions:
 
 **Requirements:**
 
